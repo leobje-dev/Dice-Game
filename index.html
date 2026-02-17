@@ -9,26 +9,37 @@
   </head>
 
   <body>
-    <!-- ===== Start Screen ===== -->
-    <section id="startScreen">
-      <!-- Knappen skapas via JS -->
-    </section>
+    <section id="startScreen"></section>
 
-    <!-- ===== Game Screen ===== -->
     <section id="gameScreen">
       <header>
         <h1>Tärningsduell!</h1>
       </header>
 
-      <main class="throwContainer">
-        <h3 class="diceNumber"></h3>
-        <button id="throwBtn">Kasta tärningen!</button>
-      </main>
-
-      <div class="botScoreContainer">
-        <h4>Datorns Score:</h4>
-        <p class="botScore"></p>
+      <div class="scoreContainers">
+        <div class="botScoreContainer">
+          <h3 class="botScore"></h3>
+        </div>
+        <main class="throwContainer">
+          <h3 class="diceNumber"></h3>
+        </main>
       </div>
+
+      <div class="scoreBoard">
+        <div class="playerScoreBoard">
+          <h4>Dina Poäng:</h4>
+          <ul id="addPlayerScore">
+            <li></li>
+          </ul>
+        </div>
+        <div class="botScoreBoard">
+          <h4>Datorns Poäng:</h4>
+          <ul id="addBotScore">
+            <li></li>
+          </ul>
+        </div>
+      </div>
+      <button id="throwBtn">Kasta tärningen!</button>
     </section>
   </body>
 </html>

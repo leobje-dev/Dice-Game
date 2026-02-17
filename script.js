@@ -4,30 +4,38 @@ const startScreen = document.querySelector("#startScreen");
 const gameScreen = document.querySelector("#gameScreen");
 const botScoreContainer = document.querySelector(".botScoreContainer");
 const botScore = document.querySelector(".botScore");
+const addPlayerScore = document.querySelector("#addPlayerScore");
+const addBotScore = document.querySelector("#addBotScore");
 
 
-// Göm spelet från början
 gameScreen.classList.add("hidden");
 
-// Skapa startknapp INUTI startScreen
 const startBtn = document.createElement("button");
 startBtn.textContent = "Klicka här för att Spela";
 startBtn.classList.add("startBtn");
 
 startScreen.appendChild(startBtn);
 
-// När man klickar start
 startBtn.addEventListener("click", () => {
   startScreen.classList.add("hidden");
   gameScreen.classList.remove("hidden");
 });
 
-// Slumptal 1–6
-function randomNumFunction() {
+function randomNumFunctionPlayer() {
   const randomNum = Math.floor(Math.random() * 6) + 1;
   diceNumber.textContent = randomNum;
 }
+function randomNumFunctionBot() {
+  const randomNum2 = Math.floor(Math.random() * 6) + 1;
+  botScore.textContent = randomNum2;
+}
 
-throwBtn.addEventListener("click", randomNumFunction);
+const scoreListBot = document.createElement("li");
+scoreListBot.textContent = randomNumFunctionBot;
+addBotScore.appendChild(scoreListBot);
 
+throwBtn.addEventListener("click", () => {
+    randomNumFunctionPlayer();
+    randomNumFunctionBot();
+});
 
