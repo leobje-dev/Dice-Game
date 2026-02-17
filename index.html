@@ -1,13 +1,34 @@
-<!DOCTYPE html>
-<html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Dice Game</title>
-    <script src="script.js"></script>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-    
-</body>
+<!doctype html>
+<html lang="sv">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Tärningsduell</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+
+  <body>
+    <!-- ===== Start Screen ===== -->
+    <section id="startScreen">
+      <!-- Knappen skapas via JS -->
+    </section>
+
+    <!-- ===== Game Screen ===== -->
+    <section id="gameScreen">
+      <header>
+        <h1>Tärningsduell!</h1>
+      </header>
+
+      <main class="throwContainer">
+        <h3 class="diceNumber"></h3>
+        <button id="throwBtn">Kasta tärningen!</button>
+      </main>
+
+      <div class="botScoreContainer">
+        <h4>Datorns Score:</h4>
+        <p class="botScore"></p>
+      </div>
+    </section>
+  </body>
 </html>
